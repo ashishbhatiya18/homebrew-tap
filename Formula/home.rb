@@ -1,16 +1,16 @@
 class Home < Formula
   desc "Run your homelab from your Mac: nodes, stacks, upgrades and encrypted backups"
   homepage "https://github.com/ashishbhatiya18/homelab/tree/main/home-cli"
-  version "0.12.7"
+  version "0.13.0"
   license "MIT"
 
   on_arm do
-    url "https://ghcr.io/v2/ashishbhatiya18/home-cli/blobs/sha256:7560cf60b30143a26e1304d8a7b4f75c36a053f521ee6549c94259a669ffbbdc"
-    sha256 "7560cf60b30143a26e1304d8a7b4f75c36a053f521ee6549c94259a669ffbbdc"
+    url "https://ghcr.io/v2/ashishbhatiya18/home-cli/blobs/sha256:98b1691b72e66a863da5a3e98426534682376930900447458c29df18d4f05c1a"
+    sha256 "98b1691b72e66a863da5a3e98426534682376930900447458c29df18d4f05c1a"
   end
   on_intel do
-    url "https://ghcr.io/v2/ashishbhatiya18/home-cli/blobs/sha256:05beb3f0afbe95255627f3daf19c5c9c4dea2fc5893b2c532f0cad2de2cb578f"
-    sha256 "05beb3f0afbe95255627f3daf19c5c9c4dea2fc5893b2c532f0cad2de2cb578f"
+    url "https://ghcr.io/v2/ashishbhatiya18/home-cli/blobs/sha256:aa5f102cf26e2ee7b55efdeab92db70237ccbab17db678acb169b1747d55a0c2"
+    sha256 "aa5f102cf26e2ee7b55efdeab92db70237ccbab17db678acb169b1747d55a0c2"
   end
 
   depends_on "libpq" # pg_restore/psql/pg_dump for backup validation and restores
@@ -23,7 +23,7 @@ class Home < Formula
     <<~EOS
       Run `home` to set up your nodes and `home br setup` for backups, then
       `home install` to start the background jobs, one brew service each:
-      home-backup, home-check, home-cleanup, home-deploy (see `home jobs`).
+      home-backup, home-check, home-cleanup, home-deploy, home-videos (see `home jobs`).
       Coming from hbr? `home br` picks up your hbr settings automatically.
     EOS
   end
