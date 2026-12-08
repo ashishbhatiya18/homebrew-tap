@@ -1,16 +1,16 @@
 class Home < Formula
   desc "Run your homelab from your Mac: nodes, stacks, upgrades and encrypted backups"
   homepage "https://github.com/ashishbhatiya18/homelab/tree/main/home-cli"
-  version "0.14.0"
+  version "0.14.1"
   license "MIT"
 
   on_arm do
-    url "https://ghcr.io/v2/ashishbhatiya18/home-cli/blobs/sha256:55a6ad824c9539960510d6291552fe58e5db50c560a9971a06be7fd4e46f1215"
-    sha256 "55a6ad824c9539960510d6291552fe58e5db50c560a9971a06be7fd4e46f1215"
+    url "https://ghcr.io/v2/ashishbhatiya18/home-cli/blobs/sha256:5fd12c4bc6d883a808bedfe3f191d109e4482ab88b6b9a0af07ba09277a53531"
+    sha256 "5fd12c4bc6d883a808bedfe3f191d109e4482ab88b6b9a0af07ba09277a53531"
   end
   on_intel do
-    url "https://ghcr.io/v2/ashishbhatiya18/home-cli/blobs/sha256:c172496fc1fffa8c8c1c863e0645c11f476b7cf427a75022c7f534a9237d2916"
-    sha256 "c172496fc1fffa8c8c1c863e0645c11f476b7cf427a75022c7f534a9237d2916"
+    url "https://ghcr.io/v2/ashishbhatiya18/home-cli/blobs/sha256:daca4b7520046cb361699ebfe7c9274ede31b085ea83b391b0182f89dc0168d0"
+    sha256 "daca4b7520046cb361699ebfe7c9274ede31b085ea83b391b0182f89dc0168d0"
   end
 
   depends_on "libpq" # pg_restore/psql/pg_dump for backup validation and restores
