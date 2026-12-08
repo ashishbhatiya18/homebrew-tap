@@ -1,16 +1,16 @@
 class HomeVideos < Formula
-  desc "home background job: daily re-encoding of Immich videos to save disk space"
+  desc "home background job: re-encoding of Immich videos while charging, to save disk space"
   homepage "https://github.com/ashishbhatiya18/homelab/tree/main/home-cli"
-  version "0.14.1"
+  version "0.15.0"
   license "MIT"
 
   on_arm do
-    url "https://ghcr.io/v2/ashishbhatiya18/home-cli/blobs/sha256:5fd12c4bc6d883a808bedfe3f191d109e4482ab88b6b9a0af07ba09277a53531"
-    sha256 "5fd12c4bc6d883a808bedfe3f191d109e4482ab88b6b9a0af07ba09277a53531"
+    url "https://ghcr.io/v2/ashishbhatiya18/home-cli/blobs/sha256:cbec5fe228621a10335c85d0fb5e6eb24577f50f5e6776b21d529b03141db260"
+    sha256 "cbec5fe228621a10335c85d0fb5e6eb24577f50f5e6776b21d529b03141db260"
   end
   on_intel do
-    url "https://ghcr.io/v2/ashishbhatiya18/home-cli/blobs/sha256:daca4b7520046cb361699ebfe7c9274ede31b085ea83b391b0182f89dc0168d0"
-    sha256 "daca4b7520046cb361699ebfe7c9274ede31b085ea83b391b0182f89dc0168d0"
+    url "https://ghcr.io/v2/ashishbhatiya18/home-cli/blobs/sha256:6a69bdeb49869ac0c151c3a4454b0d8747ca66795549e53392dc6b96390e036a"
+    sha256 "6a69bdeb49869ac0c151c3a4454b0d8747ca66795549e53392dc6b96390e036a"
   end
 
   depends_on "ashishbhatiya18/tap/home"
@@ -28,7 +28,7 @@ class HomeVideos < Formula
   service do
     run [opt_libexec/"home-videos"]
     run_type :interval
-    interval 3600
+    interval 300
     environment_variables PATH: "#{HOMEBREW_PREFIX}/bin:#{HOMEBREW_PREFIX}/opt/libpq/bin:/usr/bin:/bin:/usr/sbin:/sbin"
     log_path var/"log/home-videos.log"
     error_log_path var/"log/home-videos.log"
