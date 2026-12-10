@@ -1,20 +1,20 @@
 class HomeCheck < Formula
   desc "home background job: daily node and update check with a notification"
-  homepage "https://github.com/ashishbhatiya18/homelab/tree/main/home-cli"
+  homepage "https://github.com/ashishbhatiya18/cli/tree/main/home"
   version "0.15.2"
   license "MIT"
 
   on_arm do
-    url "https://ghcr.io/v2/ashishbhatiya18/home-cli/blobs/sha256:92ce636337a3df8d6fef11cd65617205369947c9d111692230bdaabeed38d1dd"
-    sha256 "92ce636337a3df8d6fef11cd65617205369947c9d111692230bdaabeed38d1dd"
+    url "https://github.com/ashishbhatiya18/cli/releases/download/home-v0.15.2/home_darwin_arm64.tar.gz"
+    sha256 "3f247a4aed205b1b67fe56a9de3ae2e95b554e2b8ede8bcbed21312b4035ffe4"
   end
   on_intel do
-    url "https://ghcr.io/v2/ashishbhatiya18/home-cli/blobs/sha256:b46b4cfde2ebdd80d2c70e648817d8638f0e2d63d1b4fd1855765e03c7496e62"
-    sha256 "b46b4cfde2ebdd80d2c70e648817d8638f0e2d63d1b4fd1855765e03c7496e62"
+    url "https://github.com/ashishbhatiya18/cli/releases/download/home-v0.15.2/home_darwin_amd64.tar.gz"
+    sha256 "1cc9d62fde177d9f3609e53739c548d1ca6e45bda0c00b1654cc0557338f4d78"
   end
 
   depends_on "ashishbhatiya18/tap/home"
-  
+
 
   def install
     (libexec/"home-check").write <<~SH
