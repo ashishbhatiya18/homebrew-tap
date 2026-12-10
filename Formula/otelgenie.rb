@@ -1,25 +1,26 @@
 class Otelgenie < Formula
   desc "From a collector endpoint to working OpenTelemetry, guided, on your own machine"
-  homepage "https://github.com/ashishbhatiya18/otelgenie"
+  homepage "https://github.com/ashishbhatiya18/cli/tree/main/otelgenie"
+  version "0.3.1"
 
   on_macos do
     on_arm do
-      url "https://github.com/ashishbhatiya18/otelgenie/releases/download/v0.3.0/otelgenie-darwin-arm64.tar.gz"
-      sha256 "caa087658eacd0e45787ed9b2fc3b3622d6e5da7470a181dc2775a86a638875e"
+      url "https://github.com/ashishbhatiya18/cli/releases/download/otelgenie-v0.3.1/otelgenie_darwin_arm64.tar.gz"
+      sha256 "7bb619e81602eab45f4c186fc7236c28247d9a07b4062287682c9513e144f61a"
     end
     on_intel do
-      url "https://github.com/ashishbhatiya18/otelgenie/releases/download/v0.3.0/otelgenie-darwin-amd64.tar.gz"
-      sha256 "1eec41ce0e60b8ac081f08b7b74d5186a2452b54249c1bc6aed870c9def7862d"
+      url "https://github.com/ashishbhatiya18/cli/releases/download/otelgenie-v0.3.1/otelgenie_darwin_amd64.tar.gz"
+      sha256 "c81ba7289f7fc9453121454ae4d5dc3e75d13b0d37b71107988bbda6b8f1d1b9"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/ashishbhatiya18/otelgenie/releases/download/v0.3.0/otelgenie-linux-arm64.tar.gz"
-      sha256 "0b79d1f46fc35070b726cf61a854744884b42253431d54d2fddbcf2cd4a6053b"
+      url "https://github.com/ashishbhatiya18/cli/releases/download/otelgenie-v0.3.1/otelgenie_linux_arm64.tar.gz"
+      sha256 "059ff230637f3161d32903b88480ede4e3c6655e9ae0a5b1ac447d475f24cded"
     end
     on_intel do
-      url "https://github.com/ashishbhatiya18/otelgenie/releases/download/v0.3.0/otelgenie-linux-amd64.tar.gz"
-      sha256 "93f909eb45999ad17780ed456da2be008a84b316d4e2d318ef739568ce0684b5"
+      url "https://github.com/ashishbhatiya18/cli/releases/download/otelgenie-v0.3.1/otelgenie_linux_amd64.tar.gz"
+      sha256 "c3bc183da2f6f4e5726f73ed308c38e730dc99e8bf2d7a1848c7d0535b2a4fcb"
     end
   end
 
