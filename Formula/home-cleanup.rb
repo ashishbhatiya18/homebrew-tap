@@ -1,16 +1,16 @@
 class HomeCleanup < Formula
   desc "home background job: daily pruning of unused images and caches on every node"
   homepage "https://github.com/ashishbhatiya18/cli/tree/main/home"
-  version "0.15.2"
+  version "0.15.3"
   license "MIT"
 
   on_arm do
-    url "https://github.com/ashishbhatiya18/cli/releases/download/home-v0.15.2/home_darwin_arm64.tar.gz"
-    sha256 "3f247a4aed205b1b67fe56a9de3ae2e95b554e2b8ede8bcbed21312b4035ffe4"
+    url "https://github.com/ashishbhatiya18/cli/releases/download/home-v0.15.3/home_darwin_arm64.tar.gz"
+    sha256 "e0534715e9d5cc21bfbd1a7590975985ab42b0c24f6eb91af38ed4e346d77dd7"
   end
   on_intel do
-    url "https://github.com/ashishbhatiya18/cli/releases/download/home-v0.15.2/home_darwin_amd64.tar.gz"
-    sha256 "1cc9d62fde177d9f3609e53739c548d1ca6e45bda0c00b1654cc0557338f4d78"
+    url "https://github.com/ashishbhatiya18/cli/releases/download/home-v0.15.3/home_darwin_amd64.tar.gz"
+    sha256 "ddb6222b1e791476e0b2f713adf9cd2138bdf44f979ad521b3d7f9c1a19709bc"
   end
 
   depends_on "ashishbhatiya18/tap/home"
