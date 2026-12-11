@@ -1,16 +1,16 @@
 class HomeCheck < Formula
   desc "home background job: daily node and update check with a notification"
   homepage "https://github.com/ashishbhatiya18/cli/tree/main/home"
-  version "0.16.0"
+  version "0.17.0"
   license "MIT"
 
   on_arm do
-    url "https://github.com/ashishbhatiya18/cli/releases/download/home-v0.16.0/home_darwin_arm64.tar.gz"
-    sha256 "fcbcb281b3befe0deb62c96609c038846daf23803ab5854ec12278a60ef87163"
+    url "https://github.com/ashishbhatiya18/cli/releases/download/home-v0.17.0/home_darwin_arm64.tar.gz"
+    sha256 "54b5f820a179a6566afe6fcbcf4cbc754bc029882fcf7f4325cf29d41687aac0"
   end
   on_intel do
-    url "https://github.com/ashishbhatiya18/cli/releases/download/home-v0.16.0/home_darwin_amd64.tar.gz"
-    sha256 "076a9f81ec2b663e463a710628e5fc0df4a06a87e4135cc747685a0817ce5bd2"
+    url "https://github.com/ashishbhatiya18/cli/releases/download/home-v0.17.0/home_darwin_amd64.tar.gz"
+    sha256 "e34d7e96854fb4c2adcbec0d776550c24b6277175539becfe75be15448c25a4e"
   end
 
   depends_on "ashishbhatiya18/tap/home"
