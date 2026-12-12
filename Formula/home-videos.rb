@@ -1,16 +1,16 @@
 class HomeVideos < Formula
   desc "home background job: re-encoding of Immich videos while charging, to save disk space"
   homepage "https://github.com/ashishbhatiya18/cli/tree/main/home"
-  version "0.18.0"
+  version "0.19.0"
   license "MIT"
 
   on_arm do
-    url "https://github.com/ashishbhatiya18/cli/releases/download/home-v0.18.0/home_darwin_arm64.tar.gz"
-    sha256 "8984bdbe94f62297d1565c8acd91d5fe6065fa42c4602407f97895c31b497cdc"
+    url "https://github.com/ashishbhatiya18/cli/releases/download/home-v0.19.0/home_darwin_arm64.tar.gz"
+    sha256 "1df5bcdd67f3fd2fcf7f3919877a5979e9feab5117d73852b1eae4cd93d798ce"
   end
   on_intel do
-    url "https://github.com/ashishbhatiya18/cli/releases/download/home-v0.18.0/home_darwin_amd64.tar.gz"
-    sha256 "dee51ba6c69358029fabe5b61cea8d9c7b208954c0dbadfe1313315a8e823db5"
+    url "https://github.com/ashishbhatiya18/cli/releases/download/home-v0.19.0/home_darwin_amd64.tar.gz"
+    sha256 "dd8fc709bab52e3028cc59a5cbc8b1983d619ce9cd99acb4550a3ecef52c8464"
   end
 
   depends_on "ashishbhatiya18/tap/home"
