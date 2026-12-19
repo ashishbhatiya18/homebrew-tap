@@ -1,27 +1,27 @@
 class Taily < Formula
   desc "Use services on your tailnet (Jellyfin…) from devices on this network"
   homepage "https://github.com/ashishbhatiya18/cli/tree/main/taily"
-  version "0.1.1"
+  version "0.1.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/ashishbhatiya18/cli/releases/download/taily-v0.1.1/taily_darwin_arm64.tar.gz"
-      sha256 "126857c2ad26c115b9b913b33abc9d8e75454d4e075180f79ab3d82d917aec0f"
+      url "https://github.com/ashishbhatiya18/cli/releases/download/taily-v0.1.2/taily_darwin_arm64.tar.gz"
+      sha256 "eaf1b5f010540049df59be27f9139fa676acf3e80cebbace33a806ad0055a0e5"
     end
     on_intel do
-      url "https://github.com/ashishbhatiya18/cli/releases/download/taily-v0.1.1/taily_darwin_amd64.tar.gz"
-      sha256 "ee0cb0985d03ed9aa8d515772f0a5a74154579925b88331183b9bd0d655820e1"
+      url "https://github.com/ashishbhatiya18/cli/releases/download/taily-v0.1.2/taily_darwin_amd64.tar.gz"
+      sha256 "839d7f9225c8c1a770136c9364cce9fbec0cdfa946600a9773e56b382387fb11"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/ashishbhatiya18/cli/releases/download/taily-v0.1.1/taily_linux_arm64.tar.gz"
-      sha256 "ceaecdef77f76c1d147ffe1f15094f7b66b777c3b67eb36466e0499e3f94c741"
+      url "https://github.com/ashishbhatiya18/cli/releases/download/taily-v0.1.2/taily_linux_arm64.tar.gz"
+      sha256 "b9b12e7e62e3bc2fe0daf01d325cab77e36b94a5bb314ec4c6d697916af11cc2"
     end
     on_intel do
-      url "https://github.com/ashishbhatiya18/cli/releases/download/taily-v0.1.1/taily_linux_amd64.tar.gz"
-      sha256 "709ab100d2a6f276e487bfc2ad57f4c52feeb9422457f7cba403758e7a954f15"
+      url "https://github.com/ashishbhatiya18/cli/releases/download/taily-v0.1.2/taily_linux_amd64.tar.gz"
+      sha256 "4796a9d6379752c397a96924fdcb4b1328f95959d7e046f5bf18b69189579cca"
     end
   end
 
